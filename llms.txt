@@ -157,6 +157,11 @@ Summary: This course guides administrators through enabling and configuring Sona
 Topics: Enabling SonarQube Advanced Security; Creating and customizing a license profile; Verifying SCA is enabled; Configuring a quality gate for dependency risks; Working with a Software Bill of Materials (SBOM); Resources and best practices
 Tags: Onboarding, Beginner, Advanced Security
 
+## [Connecting your AI agent to SonarQube Cloud-hosted MCP Server](https://www.sonarsource.com/learn/course/agentic-development/34ea87fb-bfc2-4a49-bb9e-425ba036ddee/connecting-your-ai-agent-to-sonarqube-cloud-hosted-mcp-server)
+Summary: In this course, you'll learn how to connect your AI coding agent to the SonarQube Cloud-hosted MCP Server using OAuth sign-in, so you can work with your SonarQube Cloud project data without leaving your AI tool. You'll also learn how to set up token-based access for clients that can't use OAuth.
+Topics: SonarQube Cloud-hosted MCP Server; OAuth sign-in; Claude Code connection; Token-based authentication; MCP Server configuration generator; Read-only access
+Tags: SonarQube MCP Server, Onboarding, SonarQube Cloud, Video
+
 ## [Creating global analysis tokens in SonarQube Server](https://www.sonarsource.com/learn/course/sonarqube-server/1b955a3c-274a-4a62-94fa-45e69ac71c08/creating-global-analysis-tokens-in-sonarqube-server)
 Summary: This course explains how to use SonarQube Server global analysis tokens to manage secure, automated code analysis across all of your projects. It covers the purpose of these tokens and how to generate them within SonarQube.
 Topics: Purpose of global analysis tokens; How to create a global analysis token; The importance of the Global Execute Analysis permission; Setting an expiration date for a token; Storing a newly generated token securely; How to use the token in CI/CD workflows and SonarScanner analysis
@@ -196,6 +201,11 @@ Tags: SonarQube Server, Intermediate
 Summary: You will learn how to use automatic analysis in SonarQube Cloud to receive immediate code quality and security feedback directly from your repositories. This course demonstrates how to start analyzing code in minutes without the need to configure complex CI/CD pipelines or build scripts.
 Topics: Benefits of automatic analysis such as reduced onboarding friction and continuous feedback on pull requests; Workflow differences between automatic and CI-based analysis methods; Platform support for GitHub and Azure DevOps; Language-specific requirements and constraints for Java, .NET, and C/C++; Eligibility criteria including supported language thresholds and file size limits; Organization-level and project-level activation procedures; Scope customization via the SonarQube Cloud UI or properties files; Limitations regarding code coverage, monorepos, and analysis logs
 Tags: SonarQube Cloud, Beginner
+
+## [Getting started with secretless analysis with SonarQube Cloud](https://www.sonarsource.com/learn/course/sonarqube-cloud/948b5fea-f104-4487-b5d6-91c93412378b/getting-started-with-secretless-analysis-with-sonarqube-cloud)
+Summary: In this course, you'll learn how secretless analysis lets GitHub Actions workflows authenticate to SonarQube Cloud without a stored token, how to turn it on, and how to update your workflow.
+Topics: Secretless analysis; OpenID Connect (OIDC); Ephemeral tokens; GitHub Actions workflow setup; Repository trust and access
+Tags: GitHub, GitLab, Authorization, SonarQube Cloud, Video, Authentication
 
 ## [Getting started with Sonar: Onboarding essentials](https://www.sonarsource.com/learn/course/core-concepts/71f50722-68bc-4504-bec9-cc269ed96f36/getting-started-with-sonar-onboarding-essentials)
 Summary: This course is designed to help you quickly get started using your Sonar products. It allows you to choose an onboarding path tailored by role, product, or onboarding topic. You'll explore essential Sonar resources, become familiar with online training and technical documentation, and learn where to go to find answers and get help.
