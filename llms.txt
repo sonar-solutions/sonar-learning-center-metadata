@@ -203,8 +203,8 @@ Topics: Benefits of automatic analysis such as reduced onboarding friction and c
 Tags: SonarQube Cloud, Beginner
 
 ## [Getting started with secretless analysis with SonarQube Cloud](https://www.sonarsource.com/learn/course/sonarqube-cloud/948b5fea-f104-4487-b5d6-91c93412378b/getting-started-with-secretless-analysis-with-sonarqube-cloud)
-Summary: In this course, you'll learn how secretless analysis lets GitHub Actions workflows authenticate to SonarQube Cloud without a stored token, how to turn it on, and how to update your workflow.
-Topics: Secretless analysis; OpenID Connect (OIDC); Ephemeral tokens; GitHub Actions workflow setup; Repository trust and access
+Summary: In this course, you'll learn how to set up secretless analysis in SonarQube Cloud so your GitHub Actions workflow can scan code without storing a token as a secret. You'll see how secretless analysis works, how to turn it on and update your workflow, and what to know before you roll it out.
+Topics: Secretless analysis; OpenID Connect (OIDC) authentication; GitHub Actions workflow configuration; Short-lived token duration; Repository-based trust and security considerations
 Tags: GitHub, GitLab, Authorization, SonarQube Cloud, Video, Authentication
 
 ## [Getting started with Sonar: Onboarding essentials](https://www.sonarsource.com/learn/course/core-concepts/71f50722-68bc-4504-bec9-cc269ed96f36/getting-started-with-sonar-onboarding-essentials)
@@ -226,6 +226,11 @@ Tags: SonarQube Hunter Agent, Beginner, Integration
 Summary: In this course, you'll learn how to set up SonarQube Remediation Agent in SonarQube Cloud so it can generate, verify, and deliver fix suggestions as pull requests. You'll connect your DevOps platform, add an LLM provider key, enable remediation modes, and verify your setup.
 Topics: Remediation Agent features; LLM provider keys; DevOps platform connection; Remediation modes; Pull request review; Troubleshooting; Best practices
 Tags: Beginner, SonarQube Remediation Agent, Integration
+
+## [Getting started with SonarQube secret detection](https://www.sonarsource.com/learn/course/core-concepts/14609095-4776-462f-b3db-6423511cf83f/getting-started-with-sonarqube-secret-detection)
+Summary: In this course, you'll learn how to use SonarQube secret detection to find and investigate exposed credentials. You'll practice with a synthetic secret: first in a local SonarQube CLI scan and SonarQube for IDE, then in pull request analysis from your continuous integration and continuous delivery (CI/CD) pipeline in SonarQube Cloud or SonarQube Server.
+Topics: Secret detection; Local SonarQube CLI secrets scans; SonarQube for IDE; Pull request analysis with GitHub Actions; Secret issue investigation and verification; SonarQube CLI hooks; Troubleshooting secret scanning
+Tags: SonarQube Server, SonarQube Cloud, SonarQube IDE, Intermediate, secret scanning
 
 ## [Getting started with the Sonar License Portal](https://www.sonarsource.com/learn/course/core-concepts/f5c3a629-79b8-4740-ac09-20e056a257fc/getting-started-with-the-sonar-license-portal)
 Summary: In this course, you'll learn how to set up your Sonar portal sign-in, log in to the Sonar License Portal for the first time, and view your SonarQube Server license details. You'll also learn how to assign license managers and how the license manager role differs from the SonarQube administrator role.
@@ -271,6 +276,11 @@ Tags: GitHub, Authorization, Onboarding, Authentication, Integration
 Summary: This course guides you through how to complete the initial setup of SonarQube Cloud integrated with GitLab. You'll learn how to create a SonarQube Cloud account using GitLab credentials, connect a GitLab organization, and add your first project for analysis.
 Topics: Creating a SonarQube Cloud account via GitLab authentication; Authorizing the SonarQube Cloud application on GitLab; Setting up a GitLab organization within SonarQube Cloud; Importing a GitLab group or personal project; Generating and using GitLab personal access tokens; Adding a GitLab repository as a project in SonarQube Cloud; Setting up the new code definition; Resources and best practices
 Tags: GitLab, Authorization, Onboarding, Intermediate, Authentication, Integration
+
+## [Installing SonarQube Server Data Center Edition on Amazon Elastic Compute Cloud (EC2)](https://www.sonarsource.com/learn/course/sonarqube-server/f98bdcdb-e23c-4b86-80d5-2806b217c8ea/installing-sonarqube-server-data-center-edition-on-amazon-elastic-compute-cloud-ec2)
+Summary: In this course, you'll learn how to use Terraform to deploy a SonarQube Server Data Center Edition cluster on Amazon Elastic Compute Cloud (EC2) in Amazon Web Services (AWS). You'll provision the infrastructure, validate the deployment, sign in to SonarQube, and activate your license.
+Topics: SonarQube Server Data Center Edition on Amazon EC2; Infrastructure as Code with Terraform; Cluster architecture with application nodes and search nodes; Amazon RDS for PostgreSQL; Network, DNS, and TLS configuration; Optional agentic host; Deployment validation and license activation; Troubleshooting and teardown
+Tags: SonarQube Server, Intermediate, AWS, Integration
 
 ## [Installing SonarQube Server Data Center edition on Amazon Elastic Kubernetes Service (EKS)](https://www.sonarsource.com/learn/course/sonarqube-server/adba64c6-265a-4846-aacc-a89e600023da/installing-sonarqube-server-data-center-edition-on-amazon-elastic-kubernetes-service-eks)
 Summary: This course teaches you how to deploy SonarQube Server Data Center edition on AWS using Terraform and Amazon Elastic Kubernetes Service (EKS). You'll learn how to build a highly available, resilient, and scalable environment by leveraging Terraform Infrastructure as Code (IaC) principles to streamline complex manual configurations.
